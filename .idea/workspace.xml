@@ -5,24 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="50bc8188-5c9f-4d3f-a753-8164ee67943b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/MACHINE.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BAI1/BAI1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BAI1/ListProduct.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BAI1/product.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BAI1/test_product.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BAI1/textListProduct.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BAI2/app.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/BAI2/ezapp.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data_processing/demo_csv.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data_processing/demo_exel.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data_processing/demo_json.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data_processing/demo_txt.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data_processing/demo_xml.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BAI3/SQLite.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BAI3/minmax_df.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BAI3/minmaxsort_df.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BAI3/sql_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/source/SalesTransactions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/source/SalesTransactions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/source/SalesTransactions.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/source/SalesTransactions.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/source/SalesTransactions.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,35 +42,45 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.Filing.executor": "Run",
-    "Python.Filtering.executor": "Run",
-    "Python.ListProduct.executor": "Run",
-    "Python.app.executor": "Run",
-    "Python.demo_csv.executor": "Run",
-    "Python.demo_exel.executor": "Run",
-    "Python.demo_json.executor": "Run",
-    "Python.demo_txt.executor": "Run",
-    "Python.demo_xml.executor": "Run",
-    "Python.ezapp.executor": "Run",
-    "Python.listwise.executor": "Run",
-    "Python.pairwise.executor": "Run",
-    "Python.pointwise.executor": "Run",
-    "Python.test_product.executor": "Run",
-    "Python.textListProduct.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.Filing.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Filtering.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ListProduct.executor&quot;: &quot;Run&quot;,
+    &quot;Python.SQLite.executor&quot;: &quot;Run&quot;,
+    &quot;Python.app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.demo_csv.executor&quot;: &quot;Run&quot;,
+    &quot;Python.demo_exel.executor&quot;: &quot;Run&quot;,
+    &quot;Python.demo_json.executor&quot;: &quot;Run&quot;,
+    &quot;Python.demo_txt.executor&quot;: &quot;Run&quot;,
+    &quot;Python.demo_xml.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ezapp.executor&quot;: &quot;Run&quot;,
+    &quot;Python.listwise.executor&quot;: &quot;Run&quot;,
+    &quot;Python.minmax_df.executor&quot;: &quot;Run&quot;,
+    &quot;Python.minmaxsort_df.executor&quot;: &quot;Run&quot;,
+    &quot;Python.pairwise.executor&quot;: &quot;Run&quot;,
+    &quot;Python.pointwise.executor&quot;: &quot;Run&quot;,
+    &quot;Python.sql_demo.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test_product.executor&quot;: &quot;Run&quot;,
+    &quot;Python.textListProduct.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/MACHINE&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
-  <component name="RunManager">
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\MACHINE" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.app">
     <configuration name="app" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="MACHINE" />
       <option name="ENV_FILES" value="" />
@@ -225,7 +227,7 @@
       <workItem from="1758244161083" duration="51000" />
       <workItem from="1758271185828" duration="1762000" />
       <workItem from="1758603291370" duration="7443000" />
-      <workItem from="1758673243410" duration="2317000" />
+      <workItem from="1758673243410" duration="7109000" />
     </task>
     <servers />
   </component>
@@ -247,11 +249,15 @@
     <SUITE FILE_PATH="coverage/MACHINE$pointwise.coverage" NAME="pointwise Coverage Results" MODIFIED="1758604736732" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ranking" />
     <SUITE FILE_PATH="coverage/MACHINE$test_product.coverage" NAME="test_product Coverage Results" MODIFIED="1757474856054" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/BAI1" />
     <SUITE FILE_PATH="coverage/MACHINE$Filing.coverage" NAME="Filing Coverage Results" MODIFIED="1758606447870" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/BAI2" />
+    <SUITE FILE_PATH="coverage/MACHINE$sql_demo.coverage" NAME="sql_demo Coverage Results" MODIFIED="1758682167109" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/BAI3" />
     <SUITE FILE_PATH="coverage/MACHINE$demo_txt.coverage" NAME="demo_txt Coverage Results" MODIFIED="1758080182106" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data_processing" />
+    <SUITE FILE_PATH="coverage/MACHINE$minmaxsort_df.coverage" NAME="minmaxsort_df Coverage Results" MODIFIED="1758677509697" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/BAI3" />
+    <SUITE FILE_PATH="coverage/MACHINE$SQLite.coverage" NAME="SQLite Coverage Results" MODIFIED="1758681530546" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/BAI3" />
     <SUITE FILE_PATH="coverage/MACHINE$listwise.coverage" NAME="listwise Coverage Results" MODIFIED="1758605793277" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ranking" />
     <SUITE FILE_PATH="coverage/MACHINE$demo_xml.coverage" NAME="demo_xml Coverage Results" MODIFIED="1758674670716" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data_processing" />
     <SUITE FILE_PATH="coverage/MACHINE$app.coverage" NAME="app Coverage Results" MODIFIED="1758074354845" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/BAI2" />
     <SUITE FILE_PATH="coverage/MACHINE$demo_json.coverage" NAME="demo_json Coverage Results" MODIFIED="1758675481548" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data_processing" />
+    <SUITE FILE_PATH="coverage/MACHINE$minmax_df.coverage" NAME="minmax_df Coverage Results" MODIFIED="1758677348154" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/BAI3" />
     <SUITE FILE_PATH="coverage/MACHINE$Filtering.coverage" NAME="Filtering Coverage Results" MODIFIED="1758070206303" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/BAI2" />
     <SUITE FILE_PATH="coverage/MACHINE$pairwise.coverage" NAME="pairwise Coverage Results" MODIFIED="1758605715640" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ranking" />
     <SUITE FILE_PATH="coverage/MACHINE$demo_csv.coverage" NAME="demo_csv Coverage Results" MODIFIED="1758675539143" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data_processing" />
